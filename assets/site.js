@@ -77,8 +77,8 @@ function addInternationalReferences(){
     const block=document.createElement('div');
     block.className='footer-references';
     block.innerHTML=eu
-      ? '<span><a href="https://fourth.international/" target="_blank" rel="noopener noreferrer">IV. Internazionaleko</a> kide gara.</span><span>Erreferentziazko argitalpenak: <a href="https://poderpopular.info/" target="_blank" rel="noopener noreferrer">Poder Popular</a>.</span>'
-      : '<span><a href="https://fourth.international/es/" target="_blank" rel="noopener noreferrer">IV Internacional</a>: formamos parte de ella.</span><span>Publicaciones de referencia: <a href="https://poderpopular.info/" target="_blank" rel="noopener noreferrer">Poder Popular</a>.</span>';
+      ? '<span><a href="https://fourth.international/" target="_blank" rel="noopener noreferrer">IV. Internazionaleko</a> kide gara.</span><span>Erreferentziazko argitalpenak: <a href="https://poderpopular.info/" target="_blank" rel="noopener noreferrer">Poder Popular</a> · <a href="https://vientosur.info/" target="_blank" rel="noopener noreferrer">Viento Sur</a>.</span>'
+      : '<span><a href="https://fourth.international/es/" target="_blank" rel="noopener noreferrer">IV Internacional</a>: formamos parte de ella.</span><span>Publicaciones de referencia: <a href="https://poderpopular.info/" target="_blank" rel="noopener noreferrer">Poder Popular</a> · <a href="https://vientosur.info/" target="_blank" rel="noopener noreferrer">Viento Sur</a>.</span>';
     footer.prepend(block);
   });
 }
